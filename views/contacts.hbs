@@ -1,0 +1,19 @@
+<div class="container mt-4">
+
+    <a href="/add" class="btn btn-primary">Добавить</a>
+
+    <table class="table table-striped">
+    <thead>
+    <tr>
+        <th>ФИО</th>
+        <th>Телефон</th>
+    </tr>
+    </thead>
+
+    <tbody>
+    {{#each contacts}}
+        {{> contact}}
+    {{/each}}
+    </tbody>
+</table>
+</div>
