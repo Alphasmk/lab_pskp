@@ -13,7 +13,6 @@ const getAllContacts = async (req, res) => {
     }
 };
 
-
 const getContact = async (req, res) => {
     try {
         if (req.query.id) {
